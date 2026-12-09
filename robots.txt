@@ -1,7 +1,4 @@
-# PREVIEW: blocks all crawlers while on a temporary URL. At launch, restore the commented rules.
 User-agent: *
-Disallow: /
+Allow: /
 
-# User-agent: *
-# Allow: /
-# Sitemap: https://www.allprocollisionatl.com/sitemap.xml
+Sitemap: https://allproatl.com/sitemap.xml
