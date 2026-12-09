@@ -88,7 +88,7 @@
         { "@type": "Question", "name": "Do I have to use the body shop my insurance company recommends?",
           "acceptedAnswer": { "@type": "Answer", "text": "No. In Georgia you choose where your vehicle is repaired. Your insurer can suggest shops in its network, but the decision is yours. Tell your adjuster you want the work done at All Pro Collision in Doraville and we will handle the estimate and paperwork with them." } },
         { "@type": "Question", "name": "How much does a collision repair estimate cost?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Estimates at All Pro Collision are free. Bring the vehicle by the shop in Doraville, or send photos through the estimate form and we will reply with a written, line-by-line estimate." } },
+          "acceptedAnswer": { "@type": "Answer", "text": "Estimates at All Pro Collision are free. Bring the vehicle by the shop in Doraville, or call the shop at (770) 416-9660. You get a written, line-by-line estimate." } },
         { "@type": "Question", "name": "How long will my repair take?",
           "acceptedAnswer": { "@type": "Answer", "text": "It depends on the damage and on parts availability. A bumper or single-panel repair is often done in a few days. Larger collision repairs with structural work or back-ordered parts take longer. Your written estimate includes a target completion date, and we call you if anything changes." } },
         { "@type": "Question", "name": "What is a supplement on a body shop estimate?",
@@ -139,8 +139,8 @@
       <h1><span class="chrome">Collision repair</span> <span class="red">done right.</span></h1>
       <p class="lede">All Pro Collision is an auto body shop in Doraville. We fix collision damage, match paint, straighten frames, and deal with your insurance company so you don't have to.</p>
       <div class="cta-row">
-        <a class="btn btn-red" href="#estimate"><span>Get a free estimate</span></a>
-        <a class="btn btn-ghost" href="tel:+17704169660"><span>Call (770) 416-9660</span></a>
+        <a class="btn btn-red" href="tel:+17704169660"><span>Call for a free estimate</span></a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=All+Pro+Collision+3588+Oakcliff+Rd+Doraville+GA+30340" target="_blank" rel="noopener"><span>Get directions</span></a>
       </div>
       <ul class="facts">
         <li>4.8★ on Google · 56 reviews</li>
@@ -266,7 +266,7 @@
       <h2 class="chrome">From estimate to keys back</h2>
     </div>
     <ol class="steps">
-      <li><h3>Estimate</h3><p>Stop by or send photos. You get a written estimate listing every part and labor operation.</p></li>
+      <li><h3>Estimate</h3><p>Stop by or call. You get a written estimate listing every part and labor operation.</p></li>
       <li><h3>Approval</h3><p>We send the estimate to your insurer, or to you if you're paying yourself, and order parts.</p></li>
       <li><h3>Teardown &amp; repair</h3><p>Damaged panels come off. Anything hidden is photographed and sent for approval before we fix it.</p></li>
       <li><h3>Paint</h3><p>Primed, color-matched, cleared, and blended into the surrounding panels.</p></li>
@@ -345,7 +345,7 @@
       </details>
       <details>
         <summary>How much does a collision repair estimate cost?</summary>
-        <p>Estimates at All Pro Collision are free. Bring the vehicle by the shop in Doraville, or send photos through the estimate form and we will reply with a written, line-by-line estimate.</p>
+        <p>Estimates at All Pro Collision are free. Bring the vehicle by the shop in Doraville, or call the shop at (770) 416-9660. You get a written, line-by-line estimate.</p>
       </details>
       <details>
         <summary>How long will my repair take?</summary>
@@ -389,49 +389,28 @@
   <div class="wrap split">
     <div class="stack" id="contact">
       <p class="label left">Free estimate</p>
-      <h2>Tell us what happened</h2>
-      <p class="lede">Send the basics and we'll get back to you the same business day. Photos help: we'll reply with a number to text them to.</p>
-      <address class="nap">
-        <!-- TODO-NAP: phone, street address, email, hours -->
-        <a class="big-phone" href="tel:+17704169660">(770) 416-9660</a>
-        <dl>
-          <div><dt>Shop</dt><dd>All Pro Collision<br>3588 Oakcliff Rd STE B<br>Doraville, GA 30340</dd></div>
-          <div><dt>Email</dt><dd><a href="mailto:allprocollisionatl@gmail.com">allprocollisionatl@gmail.com</a></dd></div>
-          <div><dt>Hours</dt><dd>
-            <table class="hours">
-              <tr><td>Monday – Friday</td><td>8:30 AM – 6:30 PM</td></tr>
-              <tr><td>Saturday – Sunday</td><td>Closed</td></tr>
-            </table>
-          </dd></div>
-        </dl>
-      </address>
+      <h2>Call for a free estimate</h2>
+      <p class="lede">Call for a free estimate, or stop by the shop during business hours.</p>
+      <!-- TODO-NAP: phone -->
+      <a class="big-phone" href="tel:+17704169660">(770) 416-9660</a>
+      <div class="cta-row">
+        <a class="btn btn-red" href="tel:+17704169660"><span>Call the shop</span></a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=All+Pro+Collision+3588+Oakcliff+Rd+Doraville+GA+30340" target="_blank" rel="noopener"><span>Get directions</span></a>
+      </div>
     </div>
 
-    <form class="form" id="estimate-form" novalidate>
-      <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
-      <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required></div>
-      <div class="field full"><label for="f-email">Email (optional)</label><input id="f-email" name="email" type="email" autocomplete="email"></div>
-      <div class="field"><label for="f-year">Year</label><input id="f-year" name="year" type="text" inputmode="numeric" maxlength="4" placeholder="2021"></div>
-      <div class="field"><label for="f-vehicle">Make &amp; model</label><input id="f-vehicle" name="vehicle" type="text" placeholder="Toyota Camry" required></div>
-      <div class="field"><label for="f-pay">Paying through</label>
-        <select id="f-pay" name="payment">
-          <option>My insurance</option>
-          <option>The other driver's insurance</option>
-          <option>Out of pocket</option>
-          <option>Not sure yet</option>
-        </select>
-      </div>
-      <div class="field"><label for="f-drivable">Is it drivable?</label>
-        <select id="f-drivable" name="drivable"><option>Yes</option><option>No, needs a tow</option></select>
-      </div>
-      <div class="field full"><label for="f-damage">What's damaged?</label><textarea id="f-damage" name="damage" placeholder="Rear-ended at a light. Bumper cracked, trunk won't close." required></textarea></div>
-      <input type="text" name="company" tabindex="-1" autocomplete="off" hidden aria-hidden="true">
-      <div class="full" style="display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center;padding-left:6px">
-        <button class="btn btn-red" type="submit"><span>Request estimate</span></button>
-        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-      </div>
-      <p class="form-note full">We only use your details to reply about this repair.</p>
-    </form>
+    <address class="nap">
+      <!-- TODO-NAP: street address, hours -->
+      <dl>
+        <div><dt>Shop</dt><dd>All Pro Collision<br>3588 Oakcliff Rd STE B<br>Doraville, GA 30340</dd></div>
+        <div><dt>Hours</dt><dd>
+          <table class="hours">
+            <tr><td>Monday – Friday</td><td>8:30 AM – 6:30 PM</td></tr>
+            <tr><td>Saturday – Sunday</td><td>Closed</td></tr>
+          </table>
+        </dd></div>
+      </dl>
+    </address>
   </div>
 </section>
 </main>
@@ -466,22 +445,13 @@
 </footer>
 
 <div class="callbar">
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=All+Pro+Collision+3588+Oakcliff+Rd+Doraville+GA+30340" target="_blank" rel="noopener">Directions</a>
   <a href="tel:+17704169660">Call the shop</a>
-  <a href="#estimate">Free estimate</a>
 </div>
 
 <script>
-/* ---- Estimate request form ----
-   Set FORM_ENDPOINT to a form backend URL (Formspree, Web3Forms, Netlify Forms, etc.) to have
-   requests delivered silently. While it is empty, the form opens the visitor's email app with
-   the request filled in, addressed to SHOP_EMAIL. */
-var FORM_ENDPOINT = "";
-var SHOP_EMAIL = "allprocollisionatl@gmail.com"; // TODO-NAP
-
 (function () {
   document.getElementById("yr").textContent = new Date().getFullYear();
-
-
 
   /* reviews: slow auto-scroll that loops. The visitor always wins: any touch, drag, wheel or key hands
      control to them, and auto-scroll only resumes once the row has been still for a moment, picking up
@@ -531,33 +501,6 @@ var SHOP_EMAIL = "allprocollisionatl@gmail.com"; // TODO-NAP
       requestAnimationFrame(step);
     });
   })();
-
-  var form = document.getElementById("estimate-form");
-  var status = document.getElementById("form-status");
-  form.addEventListener("submit", function (e) {
-    e.preventDefault();
-    status.className = "form-status";
-    var bad = Array.prototype.find.call(form.elements, function (el) { return el.required && !el.value.trim(); });
-    if (bad) { status.textContent = "Add your " + bad.labels[0].textContent.toLowerCase() + " so we can reply."; bad.focus(); return; }
-    if (form.company.value) return; // honeypot
-    var d = Object.fromEntries(new FormData(form)); delete d.company;
-
-    if (FORM_ENDPOINT) {
-      status.textContent = "Sending…";
-      fetch(FORM_ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(d) })
-        .then(function (r) { if (!r.ok) throw 0; form.reset(); status.className = "form-status ok"; status.textContent = "Request sent. We'll call you back the same business day."; })
-        .catch(function () { status.textContent = "That didn't go through. Call us at (770) 416-9660 instead."; });
-      return;
-    }
-    var body = [
-      "Name: " + d.name, "Phone: " + d.phone, "Email: " + (d.email || "-"),
-      "Vehicle: " + [d.year, d.vehicle].filter(Boolean).join(" "),
-      "Paying through: " + d.payment, "Drivable: " + d.drivable, "", "Damage:", d.damage
-    ].join("\n");
-    location.href = "mailto:" + SHOP_EMAIL + "?subject=" + encodeURIComponent("Estimate request: " + [d.year, d.vehicle].filter(Boolean).join(" ")) + "&body=" + encodeURIComponent(body);
-    status.className = "form-status ok";
-    status.textContent = "Your email app should open with the request filled in. Press send to finish.";
-  });
 })();
 </script>
 </body>

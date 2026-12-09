@@ -14,8 +14,6 @@ GitHub's 185.199.108-111.153, `www` CNAME to `allprocollision.github.io`, which 
    "3588 Oakcliff Rd STE B, Doraville, GA 30340"). All details must match the Google Business Profile exactly.
 2. Confirm the claims in the copy: free estimates, all insurers, the six services, hours.
 3. Add before/after photos (instructions in the `PHOTOS` comment in `index.html`).
-4. Set `FORM_ENDPOINT` at the bottom of `index.html` so estimate requests are delivered without
-   opening the visitor's email app.
 
 ## Reviews
 The reviews band on the homepage holds eight real Google reviews, copied word for word. The 4.8 rating and
