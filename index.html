@@ -283,40 +283,51 @@
     <div class="band-head">
       <p class="label left">Our work</p>
       <h2 class="chrome">Before &amp; after</h2>
-      <p class="lede">Drag across a photo to compare the damage with the finished repair.</p>
+      <p class="lede">Real repairs from our Doraville shop, photographed before and after.</p>
     </div>
-    <!-- PHOTOS: for each repair, save before/after as assets/work/NAME-before.jpg and NAME-after.jpg (4:3, about 1200px wide),
-         then replace the two .slot divs with:
-         <img class="before" src="assets/work/NAME-before.jpg" alt="2019 Honda Accord with rear bumper damage" loading="lazy">
-         <img class="after"  src="assets/work/NAME-after.jpg"  alt="Same Accord after bumper replacement and paint" loading="lazy">
-         and write a real caption (year, make, model, what was done). -->
+    <!-- PHOTOS: assets/work/NAME-before.jpg + NAME-after.jpg, square 800px, plates blurred. Add a figure per repair. -->
     <div class="gallery">
       <figure class="ba">
-        <div class="ba-frame">
-          <div class="slot before">Before photo</div>
-          <div class="slot after">After photo</div>
-          <span class="ba-tag b">Before</span><span class="ba-tag a">After</span>
-          <input id="ba-1" type="range" min="0" max="100" value="50" aria-label="Compare before and after, front-end repair">
+        <div class="ba-pair">
+          <div class="ba-shot"><img src="assets/work/kia-stinger-before.jpg" alt="Kia Stinger with a crushed rear bumper and dented quarter panel" width="800" height="800" loading="lazy" decoding="async"><span class="ba-tag b">Before</span></div>
+          <div class="ba-shot"><img src="assets/work/kia-stinger-after.jpg" alt="The same Kia Stinger with the rear bumper and quarter panel repaired" width="800" height="800" loading="lazy" decoding="async"><span class="ba-tag a">After</span></div>
         </div>
-        <figcaption>Front-end collision repair</figcaption>
+        <figcaption><b>Kia Stinger GT</b> rear bumper and quarter panel</figcaption>
       </figure>
       <figure class="ba">
-        <div class="ba-frame">
-          <div class="slot before">Before photo</div>
-          <div class="slot after">After photo</div>
-          <span class="ba-tag b">Before</span><span class="ba-tag a">After</span>
-          <input id="ba-2" type="range" min="0" max="100" value="50" aria-label="Compare before and after, bumper repair">
+        <div class="ba-pair">
+          <div class="ba-shot"><img src="assets/work/lexus-lx-before.jpg" alt="Lexus LX with the front bumper torn off, headlight damage and a cracked windshield" width="800" height="800" loading="lazy" decoding="async"><span class="ba-tag b">Before</span></div>
+          <div class="ba-shot"><img src="assets/work/lexus-lx-after.jpg" alt="The same Lexus LX with the front end rebuilt" width="800" height="800" loading="lazy" decoding="async"><span class="ba-tag a">After</span></div>
         </div>
-        <figcaption>Bumper repair &amp; refinish</figcaption>
+        <figcaption><b>Lexus LX</b> front-end collision</figcaption>
       </figure>
       <figure class="ba">
-        <div class="ba-frame">
-          <div class="slot before">Before photo</div>
-          <div class="slot after">After photo</div>
-          <span class="ba-tag b">Before</span><span class="ba-tag a">After</span>
-          <input id="ba-3" type="range" min="0" max="100" value="50" aria-label="Compare before and after, quarter panel repair">
+        <div class="ba-pair">
+          <div class="ba-shot"><img src="assets/work/bmw-330i-before.jpg" alt="BMW 330i with the trunk lid crushed and rear bumper torn away" width="800" height="800" loading="lazy" decoding="async"><span class="ba-tag b">Before</span></div>
+          <div class="ba-shot"><img src="assets/work/bmw-330i-after.jpg" alt="The same BMW 330i with the trunk, bumper and taillights restored" width="800" height="800" loading="lazy" decoding="async"><span class="ba-tag a">After</span></div>
         </div>
-        <figcaption>Quarter panel &amp; paint blend</figcaption>
+        <figcaption><b>BMW 330i</b> rear-end collision</figcaption>
+      </figure>
+      <figure class="ba">
+        <div class="ba-pair">
+          <div class="ba-shot"><img src="assets/work/nissan-rogue-before.jpg" alt="Nissan Rogue with a buckled hood, torn fender and broken headlight" width="800" height="800" loading="lazy" decoding="async"><span class="ba-tag b">Before</span></div>
+          <div class="ba-shot"><img src="assets/work/nissan-rogue-after.jpg" alt="The same Nissan Rogue with the front end repaired" width="800" height="800" loading="lazy" decoding="async"><span class="ba-tag a">After</span></div>
+        </div>
+        <figcaption><b>Nissan Rogue</b> hood, fender and headlight</figcaption>
+      </figure>
+      <figure class="ba">
+        <div class="ba-pair">
+          <div class="ba-shot"><img src="assets/work/nissan-sentra-before.jpg" alt="Nissan Sentra with a crushed front fender and door" width="800" height="800" loading="lazy" decoding="async"><span class="ba-tag b">Before</span></div>
+          <div class="ba-shot"><img src="assets/work/nissan-sentra-after.jpg" alt="The same Nissan Sentra with the fender and door repaired" width="800" height="800" loading="lazy" decoding="async"><span class="ba-tag a">After</span></div>
+        </div>
+        <figcaption><b>Nissan Sentra</b> fender and door</figcaption>
+      </figure>
+      <figure class="ba">
+        <div class="ba-pair">
+          <div class="ba-shot"><img src="assets/work/lexus-is-before.jpg" alt="Lexus IS with a cracked, pushed-in front bumper" width="800" height="800" loading="lazy" decoding="async"><span class="ba-tag b">Before</span></div>
+          <div class="ba-shot"><img src="assets/work/lexus-is-after.jpg" alt="The same Lexus IS with the front bumper repaired" width="800" height="800" loading="lazy" decoding="async"><span class="ba-tag a">After</span></div>
+        </div>
+        <figcaption><b>Lexus IS</b> front bumper</figcaption>
       </figure>
     </div>
   </div>
@@ -473,9 +484,6 @@ var SHOP_EMAIL = "allprocollisionatl@gmail.com"; // TODO-NAP
 (function () {
   document.getElementById("yr").textContent = new Date().getFullYear();
 
-  document.querySelectorAll(".ba-frame input").forEach(function (r) {
-    r.addEventListener("input", function () { r.parentNode.style.setProperty("--pos", r.value + "%"); });
-  });
 
 
   /* reviews: slow auto-scroll that loops. The visitor always wins: any touch, drag, wheel or key hands
